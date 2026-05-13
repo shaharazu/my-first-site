@@ -2,10 +2,69 @@
 <html lang="he" dir="rtl">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>האתר הראשון שלי</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111827;
+      color: white;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+
+    .box {
+      background: #1f2937;
+      padding: 40px;
+      border-radius: 20px;
+      max-width: 600px;
+      box-shadow: 0 0 30px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+      font-size: 42px;
+      margin-bottom: 20px;
+      color: #22c55e;
+    }
+
+    p {
+      font-size: 20px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      background: #22c55e;
+      color: white;
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 12px;
+      font-size: 18px;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+  </style>
 </head>
+
 <body>
-  <h1>שלום, האתר שלי באוויר</h1>
-  <p>זה האתר הראשון שבניתי דרך VS Code, Git ו-GitHub.</p>
+  <div class="box">
+    <h1>האתר עודכן בהצלחה 🚀</h1>
+
+    <p>
+      זה האתר הראשון שלי שעודכן דרך GitHub ו-Vercel.
+    </p>
+
+    <a class="btn" href="#">
+      כפתור לדוגמה
+    </a>
+  </div>
 </body>
 </html>
